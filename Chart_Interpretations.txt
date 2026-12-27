@@ -1,0 +1,8 @@
+Monthly revenue and profit
+The chart compares monthly recognised revenue and profit for delivered orders only. Use the monthly summary to identify stronger and weaker sales months; cancelled and returned orders contribute zero under the case-study rule.
+
+Margin percentage by category
+The chart compares delivered profit margin by category. A higher margin means more delivered profit per rupee of recognised revenue; compare this with category revenue and profit before prioritising a category.
+
+Cancellation rate by city
+The chart measures cancelled orders divided by all cleaned orders in each city. Investigate cities with the highest rates for fulfilment, inventory, address, or payment issues; returned orders are not counted as cancellations.
